@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d0ydfdwlbsdb7"]
+
+[ext_resource type="Texture2D" uid="uid://c4ewxeih0ur6d" path="res://g-rpg-pc.png" id="2_6mdtd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8bqwl"]
+
+[sub_resource type="TileSet" id="TileSet_8bqwl"]
+
+[node name="Main" type="Node2D" unique_id=927430468]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1539405170]
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=268582232]
+texture = ExtResource("2_6mdtd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=152189347]
+shape = SubResource("CircleShape2D_8bqwl")
+
+[node name="World" type="Node2D" parent="." unique_id=2090286223]
+
+[node name="Roof" type="TileMapLayer" parent="World" unique_id=1568572918]
+tile_set = SubResource("TileSet_8bqwl")
+
+[node name="Walls" type="TileMapLayer" parent="World" unique_id=1513057368]
+
+[node name="Ground" type="TileMapLayer" parent="World" unique_id=68876962]
+
+[node name="Bedrock" type="TileMapLayer" parent="World" unique_id=136799258]
